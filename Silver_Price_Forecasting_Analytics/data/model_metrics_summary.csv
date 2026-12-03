@@ -1,0 +1,6 @@
+Model,RMSE,MAE,Directional_Accuracy_Pct
+XGBoost,0.5447,0.4257,52.4
+Ensemble,4.3176,3.4483,47.9
+LSTM,4.7108,3.8669,48.27
+ARIMA,5.2593,4.0129,49.59
+Prophet,7.7664,6.8063,47.68

@@ -21,13 +21,13 @@ An end-to-end Data Analytics and Financial Forecasting project built using **SQL
 ## Dashboard Preview
 
 ### 1. Executive Overview
-![Executive Overview](images/overview.png)
+![Executive Overview](images/overview.png.png)
 
 ### 2. Model Comparison
-![Model Comparison](images/model_comparison.png)
+![Model Comparison](images/model_comparison.png.png)
 
 ### 3. Trading Arena — Strategy Backtest & Risk Analysis
-![Trading Arena](images/trading_arena.png)
+![Trading Arena](images/trading_arena.png.png)
 
 ---
 

@@ -22,10 +22,10 @@ An end-to-end data analytics, machine learning forecasting, and strategy backtes
 ## 3. Power BI Dashboard Previews
 
 ### Page 1: Executive Overview
-![Executive Overview](executive_overview.png.png)
+![Executive Overview](images/executive_overview.png.png)
 
 ### Page 2: Model Comparison
-![Model Comparison](model_comparison.png.png)
+![Model Comparison](images/model_comparison.png.png)
 
 ### Page 3: Trading Arena Backtest
-![Trading Arena](trading_arena.png.png)
+![Trading Arena](images/trading_arena.png.png)

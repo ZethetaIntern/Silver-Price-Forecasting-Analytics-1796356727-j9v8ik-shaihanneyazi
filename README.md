@@ -22,7 +22,7 @@ An end-to-end data analytics, machine learning forecasting, and strategy backtes
 ## 3. Power BI Dashboard Previews
 
 ### Page 1: Executive Overview
-![Executive Overview](overview.png.png)
+![Executive Overview](executive_overview.png.png)
 
 ### Page 2: Model Comparison
 ![Model Comparison](model_comparison.png.png)
